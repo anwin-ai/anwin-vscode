@@ -1,31 +1,10 @@
-# Anwin for VS Code
+# Anwin
 
 **A higher order of code intelligence.** Precise. Proven. Production-ready.
 
 Anwin understands your entire codebase: every service, every call, every data flow. Ask how anything works, see what a change will touch before you make it, and let Wingman carry the work from your first question to a shipped change, with security and compliance checked along the way. All without leaving VS Code.
 
 **Ask → Plan → Approve → Build → Ship**
-
-## Install
-
-**In VS Code**
-
-1. Download `anwin-<version>.vsix` from the [latest release](https://github.com/anwin-ai/anwin-vscode/releases/latest).
-2. Open the Extensions view, click **⋯** at its top, choose **Install from VSIX…** and pick the file. Or, in a terminal:
-
-   ```
-   code --install-extension ~/Downloads/anwin-<version>.vsix
-   ```
-
-3. Click the **Anwin** icon in the activity bar and sign in.
-
-After that, Anwin checks Open VSX for a newer version once a day and offers **Update Now**. Run **Anwin: Check for Updates** to check at any time.
-
-**In editors that install extensions from Open VSX**
-
-Search for **Anwin** in the Extensions view, or open [open-vsx.org/extension/anwin/for-vscode](https://open-vsx.org/extension/anwin/for-vscode).
-
-What changed in each version: [CHANGELOG.md](CHANGELOG.md) and [Releases](https://github.com/anwin-ai/anwin-vscode/releases).
 
 ## Why teams choose Anwin
 
@@ -205,7 +184,3 @@ Behind a proxy, or with your company's own certificates, Anwin uses VS Code's **
 ## Support
 
 Questions or problems: **support@anwin.ai**
-
-## Licence
-
-Copyright (c) 2026 Anwin Labs Private Limited. The extension is licensed under the [Anwin End User License Agreement](https://www.anwin.ai/eula). See [LICENSE](LICENSE).

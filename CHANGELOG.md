@@ -1,5 +1,31 @@
 # Changelog
 
+## 1.7.0 — 15 December 2026
+
+- When your Anwin server needs a newer version of the extension, Anwin says so once, at sign-in or on any later request, and offers **Install from VSIX…** on a self-hosted install or **Check for Updates** on Anwin cloud.
+- On a self-hosted install, licence warnings from your Anwin server appear at most once a day. When the install's licence has stopped, Anwin shows the server's message once, pauses background refreshes and keeps you signed in. It carries on by itself once the licence is valid again.
+- On self-hosted installs, credits no longer appear in the status bar, the Wingman header or under answers.
+- Plans with custom credits show **Custom** in the status bar and the Wingman header.
+- When your Anwin server offers no other sign-in options, the sign-in note asks you to sign in with your Anwin email and password.
+- Anwin looks for a new version of the extension only after you sign in to Anwin cloud, and never with Self-hosted on.
+
+## 1.6.0 — 14 December 2026
+
+- Above methods, functions and classes in a linked project, **N business rules** shows how many business rules Anwin found there. Click it to see each rule with its kind and values, then choose one to read it in full. The rules load in the background, so the editor never waits, and refresh when you save. Turn it off with the **Rule Lens** setting.
+- **Check My Changes Before Push** sends the files your branch changed since it left its upstream, with their commit messages, to Anwin, and shows the result next to your code: impact, business rules added, removed or changed and which were not asked for, security findings and how many are on lines you changed, compliance, and whether a coding assistant wrote the commits. **Open the Full Passport** opens it on the web.
+- When your branch has commits that are not pushed yet, **Check before push** appears in the status bar.
+- Before Wingman pushes, Anwin offers **Check First** or **Push Now** when this folder has changes of its own. Nothing is forced.
+
+## 1.5.0 — 14 December 2026
+
+- Coding assistants in Visual Studio Code can use Anwin's tools: they can list your projects, search the code, read files, see what a change affects, trace a request, look up business rules, and read security findings, compliance violations, database tables and house rules. Every tool only reads.
+- After you sign in, Anwin makes its own agent token for this editor, named **Visual Studio Code**, for all your projects and for 90 days. It is kept in the editor's secret storage and renewed before it runs out.
+- If the token is revoked, Anwin tells you and offers **Connect Again**. It never makes a new one without asking.
+- Signing out revokes the token.
+- **Copy Agent Connection Settings** copies the address and header for another coding tool that you set up by hand.
+- When your plan does not include connecting other coding tools, Anwin says so once and adds nothing.
+- **Open Preview** opens your project's preview in the browser, and starts it first when it is stopped. When there is no preview, Anwin shows why.
+
 ## 1.4.13 — 8 December 2026
 
 - Listing and documentation update.
