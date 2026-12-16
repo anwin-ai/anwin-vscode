@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.8.0 — 15 December 2026
+
+- On a self-hosted install with usage limits, the status bar shows how much of your tightest limit you have used, for example **Today 40 of 200 requests**. Its tooltip lists each limit for you and your organisation and when daily and monthly use resets.
+- A new setting, **Anwin › Agents: Enabled**, lets you stop the coding assistants in this editor from using Anwin's tools. It is on by default.
+- Hovering over a method also lists the business rules Anwin found in it and the last passport of a change to its file, with a link to that change.
+
 ## 1.7.0 — 15 December 2026
 
 - When your Anwin server needs a newer version of the extension, Anwin says so once, at sign-in or on any later request, and offers **Install from VSIX…** on a self-hosted install or **Check for Updates** on Anwin cloud.
