@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.8.1 — 20 December 2026
+
+- The README has a new section, **Data Anwin sends**: when the extension sends anything, what it sends, where it goes, and how it is used and kept. The extension's description says the same in one sentence.
+- To ask about Anwin Supreme for your own servers, the README now gives sales@anwin.ai.
+
 ## 1.8.0 — 15 December 2026
 
 - On a self-hosted install with usage limits, the status bar shows how much of your tightest limit you have used, for example **Today 40 of 200 requests**. Its tooltip lists each limit for you and your organisation and when daily and monthly use resets.

@@ -90,7 +90,7 @@ Add any folder from your computer, import a repository from GitHub, GitLab or Bi
 
 ### Built for the enterprise
 
-**Anwin Supreme**, which runs on your own servers, is available on request: contact support@anwin.ai. Your team uses one account across VS Code and the web: the same projects, plan, credits and history.
+**Anwin Supreme**, which runs on your own servers, is available on request: contact sales@anwin.ai. Your team uses one account across VS Code and the web: the same projects, plan, credits and history.
 
 ## Get started
 
@@ -140,8 +140,16 @@ Anwin is built for code that matters.
 - **Credentials stay protected.** Your session and each folder's sync key are kept in your operating system's secure storage.
 - **You stay in control.** Commands Wingman wants to run on your computer ask first, unless you choose to always allow them for a project. Nothing is read or sent from untrusted folders.
 - **No telemetry.** The extension collects no usage tracking.
-- **Updates you approve.** In VS Code, Anwin checks open-vsx.org for a newer version once a day, sending nothing about you or your code, and installs it only when you choose **Update Now** and the file matches the checksum Open VSX publishes. Run **Anwin: Check for Updates** to check at any time. With Self-hosted on, Anwin never checks the internet for updates.
+- **Updates through your editor.** Installed from the Visual Studio Marketplace, Anwin is kept up to date by Visual Studio Code itself and downloads nothing else. The copy published on Open VSX, when installed in Visual Studio Code, checks open-vsx.org for a newer version once a day, sending nothing about you or your code, and installs it only when you choose **Update Now** and the file matches the checksum Open VSX publishes. With Self-hosted on, Anwin never checks the internet for updates.
 - **Your servers, if you prefer.** Anwin Supreme, which runs on your own servers, is available on request.
+
+## Data Anwin sends
+
+- **When.** When you sign in, ask Wingman something, open an Anwin view, or hover over code in a project you opened in Anwin. If you add a folder from your computer, its files are also sent automatically in the background while Visual Studio Code is open, until you stop the sync. Nothing is sent before you sign in, and nothing is sent from untrusted folders.
+- **What.** Your sign-in details; the questions you ask, the files you attach and the code you select; the paths of the files you look at in a connected project; the files of a folder you add (never `.env` files, keys or certificates, and never what `.gitignore` excludes); and your editor's name and version, the extension's version, your operating system and your computer's name, so that your sessions and devices show correctly in your account. The extension collects no usage tracking.
+- **Where it goes.** Only to Anwin cloud, hosted on Amazon Web Services in the Mumbai region (India), or, with Self-hosted on, only to your company's Anwin Supreme server.
+- **How it is used and kept.** Only to provide Anwin to you and your organisation, never to train models, and never sold. It is shared only with the sub-processors listed in section 6 of our [Privacy Policy](https://www.anwin.ai/privacy), which also sets out where they process data. Your code and project data are kept until you delete the project or close your account; other retention periods are in section 8 of the Privacy Policy.
+- **Anonymisation.** Personal data is not anonymised, because it is tied to your account; only aggregated usage statistics are de-identified.
 
 [Privacy Policy](https://www.anwin.ai/privacy) · [Terms](https://www.anwin.ai/terms) · [EULA](https://www.anwin.ai/eula) · [Data Processing Agreement](https://www.anwin.ai/dpa)
 
@@ -173,7 +181,7 @@ No. You use the same Anwin account as on the web, with the same projects, plan a
 
 **Can we run Anwin on our own servers?**
 
-Anwin Supreme, for your own servers, is available on request: contact support@anwin.ai.
+Anwin Supreme, for your own servers, is available on request: contact sales@anwin.ai.
 
 ## Requirements
 
