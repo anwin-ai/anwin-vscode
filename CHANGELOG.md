@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.8.2 — 25 December 2026
+
+- The status bar and the Wingman header show the percentage of your credits left instead of a number of credits, and answers no longer list the credits they used.
+- Choosing the compliance standards to follow no longer speaks of a lock of 0 months when your choice stays open.
+- Hovering over a line with a security finding shows the finding's title without a weakness number.
+- **Security Explorer** lists the real issues first, with the same numbers as on the web, and everything else under **All findings**.
+- **Explain Selection** and **Ask Wingman About Selection** ask you to select the code first when nothing is selected.
+
 ## 1.8.1 — 20 December 2026
 
 - The README has a new section, **Data Anwin sends**: when the extension sends anything, what it sends, where it goes, and how it is used and kept. The extension's description says the same in one sentence.
