@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.8.3 — 27 December 2026
+
+- Security and compliance findings show the finding itself, without a weakness number, in the Problems panel, the lists, the tooltips and the questions sent to Wingman.
+- On a self-hosted install whose licence has expired, the status bar shows how many days are left before Anwin stops. When it has stopped, the status bar, the Anwin view and Wingman say so until a new licence is uploaded.
+
 ## 1.8.2 — 25 December 2026
 
 - The status bar and the Wingman header show the percentage of your credits left instead of a number of credits, and answers no longer list the credits they used.
